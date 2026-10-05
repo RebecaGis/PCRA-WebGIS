@@ -14,7 +14,7 @@ https://plataforma-pcra-pqburnier.netlify.app/
 
 A plataforma **WebGIS PCRA** é uma aplicação cartográfica e analítica moderna desenvolvida para o acompanhamento em tempo real das ações do **Plano Comunitário de Redução de Riscos (PCRA)** na comunidade Parque Burnier (bairros Costa Carvalho e Jardim da Lua), em Juiz de Fora (MG).
 
-O projeto é executado pela **Equipe PCRA - Parque Burnier (UFJF / FADEPE)** e financiado pelo **Ministério das Cidades / Secretaria Nacional de Periferias (SNP)**, integrando dados da **Defesa Civil de Juiz de Fora**.
+O projeto é executado pela **Equipe PCRA - Parque Burnier (SNP)** e financiado pelo **Ministério das Cidades / Secretaria Nacional de Periferias (SNP)**, integrando dados da **Defesa Civil de Juiz de Fora**.
 
 ---
 
