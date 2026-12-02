@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piloto PostGIS | Parque Burnier</title>
+<link rel="stylesheet" href="/leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#142821;font:16px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(16px,4vw,44px)}h1{margin:4px 0 10px;font-size:clamp(26px,5vw,42px)}h2{font-size:1.2rem}p{line-height:1.5}.tag{color:#63500a;background:#f7e7a7;padding:5px 9px;border-radius:5px;font-size:.85rem;font-weight:700}#map{height:clamp(320px,54vh,510px);border:1px solid #aebeb6;border-radius:12px;background:#e4eeea}nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0}nav a{color:#005448;font-weight:600}label{margin-right:8px}table{width:100%;border-collapse:collapse;background:white}th,td{text-align:left;padding:9px;border-bottom:1px solid #d0dad4}th{background:#dbece3}#status{margin:.6rem 0}
+</style>
+<main>
+<span class="tag">AMOSTRA FICTÍCIA · NÃO USAR EM CAMPO</span>
+<h1>Piloto PostGIS | Parque Burnier</h1>
+<p>Prévia local das áreas prioritárias e dos setores de risco. Sem mapa-base externo e sem conexão ao site publicado.</p>
+<nav aria-label="Camadas e exportações">
+<label><input type="checkbox" id="r" checked> Setores de risco</label>
+<label><input type="checkbox" id="a" checked> Áreas prioritárias</label>
+<a download="setores-risco-ficticios.geojson" href="/api/setores-risco">GeoJSON de risco</a>
+<a download="areas-prioritarias-ficticias.geojson" href="/api/areas-prioritarias">GeoJSON de áreas</a>
+</nav>
+<div id="map" aria-label="Mapa das geometrias fictícias" role="region"></div>
+<p id="status" role="status">Consultando o banco local…</p>
+<h2>Área sobreposta a setores R3 ou R4</h2>
+<table><thead><tr><th>Área</th><th>Setor</th><th>Grau</th><th>Sobreposição (m²)</th></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<script src="/leaflet.js"></script><script src="/app.js" defer></script>
+</html>

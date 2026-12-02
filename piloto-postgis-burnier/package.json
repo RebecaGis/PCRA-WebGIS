@@ -1,0 +1,22 @@
+{
+  "name": "piloto-postgis-burnier",
+  "version": "1.0.0",
+  "description": "Piloto local de PostGIS e Leaflet com dados fictícios",
+  "scripts": {
+    "start": "node server.mjs start",
+    "test": "node server.mjs test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "@electric-sql/pglite-postgis": "0.3.1",
+    "leaflet": "1.9.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
